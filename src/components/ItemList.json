@@ -35,7 +35,7 @@
     "name": "Dreams & Nightmares",
     "quantity": 10,
     "spendOnBuy": 82,
-    "price": 37,
+    "price": 38,
     "currency": "UAH",
     "total": "0"
   },
@@ -55,7 +55,7 @@
     "name": "Operation Hydra",
     "quantity": 1,
     "spendOnBuy": 1493.31,
-    "price": 1306,
+    "price": 1312,
     "currency": "UAH",
     "total": "0"
   },
@@ -65,7 +65,7 @@
     "name": "Operation Broken Fang",
     "quantity": 1,
     "spendOnBuy": 291.56,
-    "price": 251,
+    "price": 256,
     "currency": "UAH",
     "total": "0"
   },
@@ -75,7 +75,7 @@
     "name": "Operation Wildfire",
     "quantity": 5,
     "spendOnBuy": 153.19,
-    "price": 128,
+    "price": 134,
     "currency": "UAH",
     "total": "0"
   },
@@ -85,7 +85,7 @@
     "name": "Operation Riptide",
     "quantity": 1,
     "spendOnBuy": 405.67,
-    "price": 334,
+    "price": 343,
     "currency": "UAH",
     "total": "0"
   },
@@ -95,7 +95,7 @@
     "name": "Huntsman Weapon",
     "quantity": 2,
     "spendOnBuy": 418.7,
-    "price": 418,
+    "price": 416,
     "currency": "UAH",
     "total": "0"
   },
@@ -115,7 +115,7 @@
     "name": "Legends Sticker Capsule",
     "quantity": 3,
     "spendOnBuy": 54.46,
-    "price": 44,
+    "price": 43,
     "currency": "UAH",
     "total": "0"
   },
