@@ -15,7 +15,7 @@
     "name": "Revolution",
     "quantity": 20,
     "spendOnBuy": 13.55,
-    "price": 9,
+    "price": 10,
     "currency": "UAH",
     "total": "0"
   },
@@ -35,7 +35,7 @@
     "name": "Dreams & Nightmares",
     "quantity": 10,
     "spendOnBuy": 82,
-    "price": 48,
+    "price": 49,
     "currency": "UAH",
     "total": "0"
   },
@@ -45,7 +45,7 @@
     "name": "CS:GO Weapon Case 2",
     "quantity": 1,
     "spendOnBuy": 1161.31,
-    "price": 900,
+    "price": 923,
     "currency": "UAH",
     "total": "0"
   },
@@ -55,7 +55,7 @@
     "name": "Operation Hydra",
     "quantity": 1,
     "spendOnBuy": 1493.31,
-    "price": 1346,
+    "price": 1329,
     "currency": "UAH",
     "total": "0"
   },
@@ -65,7 +65,7 @@
     "name": "Operation Broken Fang",
     "quantity": 1,
     "spendOnBuy": 291.56,
-    "price": 325,
+    "price": 320,
     "currency": "UAH",
     "total": "0"
   },
@@ -95,7 +95,7 @@
     "name": "Huntsman Weapon",
     "quantity": 2,
     "spendOnBuy": 418.7,
-    "price": 406,
+    "price": 407,
     "currency": "UAH",
     "total": "0"
   },
@@ -105,7 +105,7 @@
     "name": "Challengers Sticker Capsule",
     "quantity": 10,
     "spendOnBuy": 132.5,
-    "price": 95,
+    "price": 92,
     "currency": "UAH",
     "total": "0"
   },
@@ -115,7 +115,7 @@
     "name": "Legends Sticker Capsule",
     "quantity": 3,
     "spendOnBuy": 54.46,
-    "price": 52,
+    "price": 50,
     "currency": "UAH",
     "total": "0"
   },
@@ -135,7 +135,7 @@
     "name": "Challengers Sticker Capsule",
     "quantity": 20,
     "spendOnBuy": 37,
-    "price": 24,
+    "price": 29,
     "currency": "UAH",
     "total": "0"
   }
